@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hikaya — Café · Étude · Fleurs · Fès</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts : Playfair Display (titres) + Montserrat (texte) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Icônes légères -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="#accueil" class="logo" onclick="showPage('accueil')">
+        <span class="logo-arabic">حكاية</span>
+        <span class="logo-tagline">Café · Étude · Fleurs</span>
+      </a>
+
+      <!-- Navigation desktop -->
+      <nav class="nav-desktop">
+        <a href="#" onclick="showPage('accueil')">Accueil</a>
+        <a href="#" onclick="showPage('concept')">Concept</a>
+        <a href="#" onclick="showPage('fidelite')">Programme de fidélité</a>
+        <a href="#" onclick="showPage('questionnaire')">📋 Questionnaire</a>
+        <a href="#" onclick="showPage('client')">Espace client</a>
+        <a href="#" onclick="showPage('admin')">Espace admin</a>
+      </nav>
+
+      <!-- Burger menu (mobile) -->
+      <button class="burger" id="burgerBtn" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Menu mobile déroulant -->
+    <nav class="nav-mobile" id="mobileMenu">
+      <a href="#" onclick="showPage('accueil'); closeMobile()">Accueil</a>
+      <a href="#" onclick="showPage('concept'); closeMobile()">Concept</a>
+      <a href="#" onclick="showPage('fidelite'); closeMobile()">Programme de fidélité</a>
+      <a href="#" onclick="showPage('questionnaire'); closeMobile()">📋 Questionnaire</a>
+      <a href="#" onclick="showPage('client'); closeMobile()">Espace client</a>
+      <a href="#" onclick="showPage('admin'); closeMobile()">Espace admin</a>
+    </nav>
+  </header>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main>
+
+    <!-- ===== PAGE : ACCUEIL ===== -->
+    <section id="page-accueil" class="page active">
+
+      <!-- Hero section -->
+      <div class="hero">
+        <div class="hero-deco deco-1">✿</div>
+        <div class="hero-deco deco-2">❀</div>
+        <div class="hero-deco deco-3">✾</div>
+        <div class="hero-content">
+          <p class="hero-eyebrow">Bienvenue à Fès ✦</p>
+          <h1 class="hero-title">Hikaya, le coffee shop-fleuriste des étudiants de Fès</h1>
+          <p class="hero-sub">Un lieu pour lire, étudier, rêver,<br>entouré de fleurs.</p>
+          <button class="btn-primary" onclick="showPage('fidelite')">
+            Découvrir le programme de fidélité <i class="fa fa-arrow-right"></i>
+          </button>
+        </div>
+        <div class="hero-image-block">
+          <img src="img-hero.png" alt="Étudiante chez Hikaya à Fès" class="hero-img" />
+        </div>
+      </div>
+
+      <!-- 3 cartes de service -->
+      <div class="section-cards">
+        <h2 class="section-title">Ce que nous offrons</h2>
+        <div class="cards-grid">
+
+          <div class="card service-card">
+            <div class="card-icon">☕</div>
+            <h3>Café de spécialité</h3>
+            <p>Des grains sélectionnés avec soin, torréfiés localement. Chaque tasse est une invitation à la pause.</p>
+            <img src="img-cafe.png" alt="Café Hikaya" class="card-img" />
+          </div>
+
+          <div class="card service-card">
+            <div class="card-icon">📚</div>
+            <h3>Espace d'étude &amp; wifi</h3>
+            <p>Un espace calme, lumineux, avec prises et wifi rapide. Votre deuxième bibliothèque, en plus douillet.</p>
+            <img src="img-etude.png" alt="Espace étude Hikaya" class="card-img" />
+          </div>
+
+          <div class="card service-card">
+            <div class="card-icon">🌸</div>
+            <h3>Fleurs &amp; bouquets à offrir</h3>
+            <p>Repartez avec un bouquet pour votre maman, votre prof ou juste pour vous faire plaisir.</p>
+            <img src="img-hero.png" alt="Ambiance Hikaya" class="card-img" />
+
+        </div>
+      </div>
+
+      <!-- Citation déco -->
+      <div class="quote-band">
+        <blockquote>« Chaque tasse a une histoire. Chaque fleur, une Hikaya. »</blockquote>
+      </div>
+
+    </section>
+
+    <!-- ===== PAGE : CONCEPT ===== -->
+    <section id="page-concept" class="page">
+      <div class="page-inner">
+        <div class="page-header">
+          <p class="eyebrow">Notre histoire</p>
+          <h2>Le concept Hikaya</h2>
+          <p class="subtitle">Un projet étudiant né à Fès, pour les étudiants de Fès.</p>
+        </div>
+
+        <div class="concept-grid">
+          <div class="concept-text">
+            <p>
+              <strong>Hikaya</strong> (حكاية) signifie « histoire » en arabe. Ce nom porte toute l'âme du projet :
+              chaque visiteur apporte avec lui sa propre histoire — ses révisions, ses rêves, ses rencontres.
+            </p>
+            <p>
+              À la croisée d'un <strong>coffee shop de spécialité</strong> et d'un <strong>fleuriste artisanal</strong>,
+              Hikaya est conçu pour les étudiants et les jeunes actifs de Fès qui cherchent un endroit où travailler
+              sans la pression d'une bibliothèque, ni le bruit d'un café ordinaire.
+            </p>
+            <p>
+              Des tables en bois clair, des plantes partout, une lumière douce qui filtre à travers de grandes fenêtres,
+              un comptoir fleuri, et l'odeur du café fraîchement préparé — voilà Hikaya.
+            </p>
+            <blockquote class="inline-quote">« Un lieu où le temps ralentit, et où les idées fleurissent. »</blockquote>
+          </div>
+
+          <div class="concept-features">
+            <div class="feature-item">
+              <span class="feature-icon">🎓</span>
+              <div>
+                <strong>Cible étudiante</strong>
+                <p>Conçu pour les étudiants de l'USMBA et de toutes les facultés de Fès.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🌿</span>
+              <div>
+                <strong>Ambiance végétale</strong>
+                <p>Plantes, bouquets de saison et décoration naturelle renouvelée chaque semaine.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🤝</span>
+              <div>
+                <strong>Espace collaboratif</strong>
+                <p>Tables individuelles et coins groupe pour travailler ensemble dans le calme.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">💛</span>
+              <div>
+                <strong>Prix accessibles</strong>
+                <p>Tarifs pensés pour les bourses étudiantes, avec un programme de fidélité avantageux.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <img src="img-etude.png" alt="Ambiance Hikaya — espace étude" class="concept-full-img" />
+      </div>
+    </section>
+
+    <!-- ===== PAGE : PROGRAMME DE FIDÉLITÉ ===== -->
+    <section id="page-fidelite" class="page">
+      <div class="page-inner">
+        <div class="page-header">
+          <p class="eyebrow">Récompenses</p>
+          <h2>Programme de fidélité Hikaya</h2>
+          <p class="subtitle">Plus vous venez, plus vous gagnez. Simple comme un café.</p>
+        </div>
+
+        <!-- Règle principale -->
+        <div class="fidelite-rule card">
+          <div class="rule-icon">⭐</div>
+          <div>
+            <h3>La règle d'or</h3>
+            <p><strong>1 boisson achetée = 1 point</strong> crédité sur votre carte numérique.<br>
+               Atteignez <strong>10 points</strong> et obtenez <strong>1 boisson 100% offerte</strong>.</p>
+          </div>
+        </div>
+
+        <!-- Timeline des étapes -->
+        <h3 class="section-mini-title">Comment ça marche ?</h3>
+        <div class="timeline">
+          <div class="timeline-step">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Je m'inscris</h4>
+              <p>Créez votre compte en 30 secondes dans l'espace client. Votre carte numérique est générée instantanément.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>Je présente mon code</h4>
+              <p>À chaque commande, présentez votre identifiant ou QR code au comptoir. Le barista scanne et valide.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>Je cumule des points</h4>
+              <p>Suivez vos points en temps réel dans votre tableau de bord. Montez de niveau à chaque visite.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h4>Je profite de cadeaux</h4>
+              <p>Boissons gratuites, réductions sur les bouquets, surprises d'anniversaire et offres exclusives VIP.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Avantages -->
+        <div class="avantages-box">
+          <h3>🎁 Vos avantages fidélité</h3>
+          <div class="avantages-grid">
+            <div class="avantage-item">☕ 1 boisson offerte tous les 10 points</div>
+            <div class="avantage-item">🌸 -10% sur tous les bouquets dès 20 points</div>
+            <div class="avantage-item">🎂 Surprise d'anniversaire exclusive</div>
+            <div class="avantage-item">⚡ Accès prioritaire aux événements Hikaya</div>
+            <div class="avantage-item">👑 Statut VIP dès 50 points cumulés</div>
+            <div class="avantage-item">📚 Réservation de table en avance</div>
+          </div>
+        </div>
+
+        <!-- Niveaux de fidélité -->
+        <h3 class="section-mini-title">Niveaux de fidélité</h3>
+        <div class="niveaux-grid">
+          <div class="niveau-card niveau-nouveau">
+            <div class="niveau-badge">🌱</div>
+            <h4>Nouveau</h4>
+            <p>0 – 9 points</p>
+            <small>Bienvenue dans la famille Hikaya !</small>
+          </div>
+          <div class="niveau-card niveau-regulier">
+            <div class="niveau-badge">🌿</div>
+            <h4>Régulier</h4>
+            <p>10 – 49 points</p>
+            <small>Vous faites partie des habitués.</small>
+          </div>
+          <div class="niveau-card niveau-vip">
+            <div class="niveau-badge">🌺</div>
+            <h4>VIP</h4>
+            <p>50+ points</p>
+            <small>Le statut Hikaya le plus exclusif.</small>
+          </div>
+        </div>
+
+        <div class="cta-center">
+          <button class="btn-primary" onclick="showPage('client')">
+            Créer mon compte &amp; obtenir ma carte <i class="fa fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PAGE : QUESTIONNAIRE ===== -->
+    <section id="page-questionnaire" class="page">
+      <div class="page-inner questionnaire-inner">
+        <div class="page-header">
+          <p class="eyebrow">Étude de marché</p>
+          <h2>Questionnaire Hikaya</h2>
+          <p class="subtitle">Aidez-nous à façonner votre futur coffee shop. Anonyme · 5 minutes.</p>
+        </div>
+
+        <!-- Bannière avec photo hero -->
+        <div class="questionnaire-banner">
+          <img src="img-hero.png" alt="Hikaya Fès" />
+          <div class="questionnaire-banner-overlay">
+            <p class="qbanner-arabic">حكاية</p>
+            <p class="qbanner-sub">« Chaque tasse a son histoire — لكل فنجان.. حكاية »</p>
+          </div>
+        </div>
+
+        <!-- Intro -->
+        <div class="card questionnaire-intro">
+          <p>Dans le cadre d'un projet d'entrepreneuriat, nous développons <strong>Hikaya</strong>, un coffee shop-fleuriste destiné aux étudiants et jeunes de Fès. Ce questionnaire est <strong>anonyme</strong> et ne prend que quelques minutes. Merci pour votre participation ! ☕🌸</p>
+        </div>
+
+        <!-- SECTION 1 : Profil -->
+        <div class="q-section">
+          <h3 class="q-section-title"><span class="q-section-num">1</span> Votre profil</h3>
+
+          <div class="q-group">
+            <label class="q-label">Sexe <span class="q-required">*</span></label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="sexe" value="Homme" /> Homme</label>
+              <label class="q-radio"><input type="radio" name="sexe" value="Femme" /> Femme</label>
+              <label class="q-radio"><input type="radio" name="sexe" value="Non précisé" /> Préfère ne pas répondre</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label" for="q-age">Tranche d'âge <span class="q-required">*</span></label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="age" value="Moins de 18 ans" /> Moins de 18 ans</label>
+              <label class="q-radio"><input type="radio" name="age" value="18-20 ans" /> 18–20 ans</label>
+              <label class="q-radio"><input type="radio" name="age" value="21-23 ans" /> 21–23 ans</label>
+              <label class="q-radio"><input type="radio" name="age" value="Plus de 23 ans" /> Plus de 23 ans</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Établissement fréquenté à Fès <span class="q-required">*</span></label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="etab" value="Droit" /> USMBA – Faculté de droit, économie et gestion</label>
+              <label class="q-radio"><input type="radio" name="etab" value="Lettres" /> USMBA – Faculté des lettres et sciences humaines</label>
+              <label class="q-radio"><input type="radio" name="etab" value="Sciences" /> USMBA – Faculté des sciences</label>
+              <label class="q-radio"><input type="radio" name="etab" value="Privé" /> École/Institut privé</label>
+              <label class="q-radio q-other-radio">
+                <input type="radio" name="etab" value="Autre" /> Autre :
+                <input type="text" class="q-other-input" placeholder="Précisez…" />
+              </label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Niveau d'études <span class="q-required">*</span></label>
+            <div class="q-options q-options-wrap">
+              <label class="q-radio"><input type="radio" name="niveau" value="L1" /> Licence 1</label>
+              <label class="q-radio"><input type="radio" name="niveau" value="L2" /> Licence 2</label>
+              <label class="q-radio"><input type="radio" name="niveau" value="L3" /> Licence 3</label>
+              <label class="q-radio"><input type="radio" name="niveau" value="M1" /> Master 1</label>
+              <label class="q-radio"><input type="radio" name="niveau" value="M2" /> Master 2</label>
+              <label class="q-radio"><input type="radio" name="niveau" value="Doctorat" /> Doctorat</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Situation</label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="situation" value="Étudiant temps plein" /> Étudiant à temps plein</label>
+              <label class="q-radio"><input type="radio" name="situation" value="Étudiant salarié" /> Étudiant salarié</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 2 : Habitudes café -->
+        <div class="q-section">
+          <h3 class="q-section-title"><span class="q-section-num">2</span> Vos habitudes café</h3>
+
+          <div class="q-group">
+            <label class="q-label">À quelle fréquence consommez-vous des boissons à l'extérieur ?</label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="freq" value="Tous les jours" /> Tous les jours</label>
+              <label class="q-radio"><input type="radio" name="freq" value="1x/semaine" /> Une fois par semaine</label>
+              <label class="q-radio"><input type="radio" name="freq" value="2-3x/mois" /> 2–3 fois par mois</label>
+              <label class="q-radio"><input type="radio" name="freq" value="Rarement" /> Rarement</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Où allez-vous le plus souvent à Fès ? <span class="q-note">(plusieurs réponses)</span></label>
+            <div class="q-options">
+              <label class="q-check"><input type="checkbox" name="lieu" value="Près faculté" /> Cafés près de la faculté</label>
+              <label class="q-check"><input type="checkbox" name="lieu" value="Centre-ville" /> Cafés au centre-ville</label>
+              <label class="q-check"><input type="checkbox" name="lieu" value="Coffee shops" /> Coffee shops (modernes, franchises…)</label>
+              <label class="q-check"><input type="checkbox" name="lieu" value="Buvette" /> Restaurants universitaires (Buvette)</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Budget moyen par sortie</label>
+            <div class="q-options q-options-wrap">
+              <label class="q-radio"><input type="radio" name="budget" value="-20" /> Moins de 20 MAD</label>
+              <label class="q-radio"><input type="radio" name="budget" value="20-30" /> 20–30 MAD</label>
+              <label class="q-radio"><input type="radio" name="budget" value="30-40" /> 30–40 MAD</label>
+              <label class="q-radio"><input type="radio" name="budget" value="+40" /> Plus de 40 MAD</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Vous y allez surtout pour :</label>
+            <div class="q-options">
+              <label class="q-check"><input type="checkbox" name="raison" value="Café rapide" /> Boire une boisson rapidement</label>
+              <label class="q-check"><input type="checkbox" name="raison" value="Amis" /> Rester pour discuter avec des amis</label>
+              <label class="q-check"><input type="checkbox" name="raison" value="Étudier seul" /> Étudier/travailler seul</label>
+              <label class="q-check"><input type="checkbox" name="raison" value="Groupe" /> Travailler en groupe (projets, révisions)</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Critères les plus importants <span class="q-note">(3 maximum)</span></label>
+            <div class="q-options q-options-wrap">
+              <label class="q-check"><input type="checkbox" name="critere" value="Prix" /> Prix abordables</label>
+              <label class="q-check"><input type="checkbox" name="critere" value="Boissons" /> Qualité des boissons</label>
+              <label class="q-check"><input type="checkbox" name="critere" value="Snacks" /> Qualité des pâtisseries/snacks</label>
+              <label class="q-check"><input type="checkbox" name="critere" value="Ambiance" /> Ambiance et décoration</label>
+              <label class="q-check"><input type="checkbox" name="critere" value="Calme" /> Calme et confort pour étudier</label>
+              <label class="q-check"><input type="checkbox" name="critere" value="Wifi" /> Wifi et prises électriques</label>
+              <label class="q-check"><input type="checkbox" name="critere" value="Proximité" /> Proximité de la faculté</label>
+              <label class="q-check"><input type="checkbox" name="critere" value="Service" /> Service du personnel</label>
+              <label class="q-check"><input type="checkbox" name="critere" value="Photo" /> Espace instagrammable</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 3 : Concept Hikaya -->
+        <div class="q-section">
+          <h3 class="q-section-title"><span class="q-section-num">3</span> Le concept Hikaya ☕🌸</h3>
+
+          <div class="q-group">
+            <label class="q-label">Connaissiez-vous des lieux combinant café et fleuriste avant ce questionnaire ?</label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="connu" value="Oui" /> Oui</label>
+              <label class="q-radio"><input type="radio" name="connu" value="Non" /> Non</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">L'idée d'un coffee shop-fleuriste vous semble :</label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="attractivite" value="Très attractive" /> Très attractive</label>
+              <label class="q-radio"><input type="radio" name="attractivite" value="Plutôt attractive" /> Plutôt attractive</label>
+              <label class="q-radio"><input type="radio" name="attractivite" value="Neutre" /> Neutre</label>
+              <label class="q-radio"><input type="radio" name="attractivite" value="Pas attractive" /> Pas du tout attractive</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Ce qui vous plairait le plus <span class="q-note">(plusieurs réponses)</span></label>
+            <div class="q-options">
+              <label class="q-check"><input type="checkbox" name="plait" value="Déco fleurs" /> Ambiance décorée avec des fleurs/plantes</label>
+              <label class="q-check"><input type="checkbox" name="plait" value="Bouquets" /> Possibilité d'acheter un bouquet</label>
+              <label class="q-check"><input type="checkbox" name="plait" value="Ateliers" /> Ateliers (composition florale, DIY, etc.)</label>
+              <label class="q-check"><input type="checkbox" name="plait" value="Photos" /> Prendre des photos dans un cadre fleuri</label>
+              <label class="q-check"><input type="checkbox" name="plait" value="Combo" /> Combiner pause café et achat de fleurs</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Seriez-vous intéressé(e) par l'achat de bouquets/plantes lors de vos visites ?</label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="achat_fleurs" value="Souvent" /> Oui, souvent</label>
+              <label class="q-radio"><input type="radio" name="achat_fleurs" value="Parfois" /> De temps en temps</label>
+              <label class="q-radio"><input type="radio" name="achat_fleurs" value="Rarement" /> Rarement</label>
+              <label class="q-radio"><input type="radio" name="achat_fleurs" value="Jamais" /> Jamais</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Boissons que vous consommez le plus <span class="q-note">(plusieurs réponses)</span></label>
+            <div class="q-options q-options-wrap">
+              <label class="q-check"><input type="checkbox" name="boissons" value="Espresso" /> Espresso / café noir</label>
+              <label class="q-check"><input type="checkbox" name="boissons" value="Cappuccino" /> Cappuccino / latte</label>
+              <label class="q-check"><input type="checkbox" name="boissons" value="Thé" /> Thé à la menthe / thé parfumé</label>
+              <label class="q-check"><input type="checkbox" name="boissons" value="Jus" /> Jus frais</label>
+              <label class="q-check"><input type="checkbox" name="boissons" value="Smoothie" /> Smoothies / milkshakes</label>
+              <label class="q-check"><input type="checkbox" name="boissons" value="Iced" /> Boissons froides (iced coffee, mocktails…)</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 4 : Prix -->
+        <div class="q-section">
+          <h3 class="q-section-title"><span class="q-section-num">4</span> Budget &amp; prix</h3>
+
+          <div class="q-group">
+            <label class="q-label">Paieriez-vous plus cher pour une ambiance fleurie avec wifi ?</label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="plus_cher" value="Oui" /> Oui</label>
+              <label class="q-radio"><input type="radio" name="plus_cher" value="Non" /> Non</label>
+              <label class="q-radio"><input type="radio" name="plus_cher" value="Peut-être" /> Peut-être</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Prix acceptable pour une boisson signature</label>
+            <div class="q-options q-options-wrap">
+              <label class="q-radio"><input type="radio" name="prix_boisson" value="-20" /> Moins de 20 MAD</label>
+              <label class="q-radio"><input type="radio" name="prix_boisson" value="20-30" /> 20–30 MAD</label>
+              <label class="q-radio"><input type="radio" name="prix_boisson" value="30-40" /> 30–40 MAD</label>
+              <label class="q-radio"><input type="radio" name="prix_boisson" value="+40" /> Plus de 40 MAD</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Prix acceptable pour un petit bouquet (3–5 fleurs)</label>
+            <div class="q-options q-options-wrap">
+              <label class="q-radio"><input type="radio" name="prix_bouquet" value="-30" /> Moins de 30 MAD</label>
+              <label class="q-radio"><input type="radio" name="prix_bouquet" value="30-50" /> 30–50 MAD</label>
+              <label class="q-radio"><input type="radio" name="prix_bouquet" value="50-70" /> 50–70 MAD</label>
+              <label class="q-radio"><input type="radio" name="prix_bouquet" value="+70" /> Plus de 70 MAD</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Produits complémentaires souhaités <span class="q-note">(plusieurs réponses)</span></label>
+            <div class="q-options q-options-wrap">
+              <label class="q-check"><input type="checkbox" name="produits" value="Pâtisseries" /> Pâtisseries et gâteaux</label>
+              <label class="q-check"><input type="checkbox" name="produits" value="Snacks" /> Sandwichs / snacks salés</label>
+              <label class="q-check"><input type="checkbox" name="produits" value="Saisonniers" /> Boissons saisonnières</label>
+              <label class="q-check"><input type="checkbox" name="produits" value="Cadeaux" /> Bougies, cartes, petits cadeaux</label>
+              <label class="q-check"><input type="checkbox" name="produits" value="Plantes" /> Plantes en pot</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 5 : Expérience idéale -->
+        <div class="q-section">
+          <h3 class="q-section-title"><span class="q-section-num">5</span> Votre expérience idéale</h3>
+
+          <div class="q-group">
+            <label class="q-label">Ambiance idéale</label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="ambiance" value="Calme" /> Très calme, adaptée à l'étude</label>
+              <label class="q-radio"><input type="radio" name="ambiance" value="Mixte" /> Mixte : espaces calmes + espaces conviviaux</label>
+              <label class="q-radio"><input type="radio" name="ambiance" value="Animée" /> Plutôt animée, ambiance sociale</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Plages horaires préférées</label>
+            <div class="q-options q-options-wrap">
+              <label class="q-check"><input type="checkbox" name="horaires" value="Matin" /> Matin (8h–11h)</label>
+              <label class="q-check"><input type="checkbox" name="horaires" value="Midi" /> Midi / pause déjeuner (12h–15h)</label>
+              <label class="q-check"><input type="checkbox" name="horaires" value="Après-midi" /> Après-midi (15h–18h)</label>
+              <label class="q-check"><input type="checkbox" name="horaires" value="Soir" /> Soir (18h–22h)</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Localisation idéale</label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="localisation" value="Proche faculté" /> À proximité immédiate de la faculté</label>
+              <label class="q-radio"><input type="radio" name="localisation" value="Zone étudiante" /> Entre plusieurs établissements (zone étudiante)</label>
+              <label class="q-radio"><input type="radio" name="localisation" value="Centre-ville" /> Centre-ville facilement accessible</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Services indispensables <span class="q-note">(plusieurs réponses)</span></label>
+            <div class="q-options q-options-wrap">
+              <label class="q-check"><input type="checkbox" name="services" value="Wifi" /> Wifi gratuit</label>
+              <label class="q-check"><input type="checkbox" name="services" value="Prises" /> Prises électriques à chaque table</label>
+              <label class="q-check"><input type="checkbox" name="services" value="Fumeur" /> Espace fumeur / non-fumeur séparé</label>
+              <label class="q-check"><input type="checkbox" name="services" value="Musique" /> Musique d'ambiance discrète</label>
+              <label class="q-check"><input type="checkbox" name="services" value="Livres" /> Bibliothèque / étagères avec livres</label>
+              <label class="q-check"><input type="checkbox" name="services" value="Groupe" /> Coin réservé aux travaux de groupe</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Événements spéciaux souhaités</label>
+            <div class="q-options">
+              <label class="q-check"><input type="checkbox" name="events" value="Floraux" /> Ateliers floraux</label>
+              <label class="q-check"><input type="checkbox" name="events" value="Soirées" /> Soirées à thème (poésie, musique, stand-up…)</label>
+              <label class="q-check"><input type="checkbox" name="events" value="Lecture" /> Clubs de lecture ou rencontres étudiants</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 6 : Réponses ouvertes -->
+        <div class="q-section">
+          <h3 class="q-section-title"><span class="q-section-num">6</span> Vos idées 💡</h3>
+
+          <div class="q-group">
+            <label class="q-label" for="q-motivation">Qu'est-ce qui vous donnerait le plus envie de visiter Hikaya ?</label>
+            <textarea id="q-motivation" class="q-textarea" rows="3" placeholder="Votre réponse…"></textarea>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label" for="q-suggestions">Suggestions ou idées pour améliorer le concept Hikaya</label>
+            <textarea id="q-suggestions" class="q-textarea" rows="3" placeholder="Votre réponse…"></textarea>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label">Seriez-vous intéressé(e) pour recevoir une invitation à l'ouverture ?</label>
+            <div class="q-options">
+              <label class="q-radio"><input type="radio" name="invitation" value="Oui" /> Oui</label>
+              <label class="q-radio"><input type="radio" name="invitation" value="Non" /> Non</label>
+            </div>
+          </div>
+
+          <div class="q-group">
+            <label class="q-label" for="q-contact">Email ou Instagram <span class="q-note">(optionnel — pour invitation à l'ouverture)</span></label>
+            <input type="text" id="q-contact" class="q-input" placeholder="votre@email.com ou @instagram" />
+          </div>
+        </div>
+
+        <!-- Bouton soumettre -->
+        <div class="q-submit-row">
+          <button class="btn-primary q-submit-btn" onclick="soumettreQuestionnaire()">
+            <i class="fa fa-paper-plane"></i> Envoyer mes réponses
+          </button>
+          <p class="q-note-legal">Ce formulaire est anonyme. Vos données ne seront jamais revendues.</p>
+        </div>
+
+        <!-- Message de confirmation (caché par défaut) -->
+        <div id="q-confirmation" class="q-confirmation" style="display:none;">
+          <div class="q-confirm-icon">🌸</div>
+          <h3>Merci infiniment !</h3>
+          <p>Vos réponses ont bien été enregistrées. Vous contribuez à faire naître quelque chose de beau à Fès.</p>
+          <p class="q-confirm-arabic">شكراً جزيلاً — حكاية</p>
+          <button class="btn-primary" onclick="showPage('accueil')">Retour à l'accueil</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== PAGE : ESPACE CLIENT ===== -->
+    <section id="page-client" class="page">
+      <div class="page-inner">
+        <div class="page-header">
+          <p class="eyebrow">Ma carte</p>
+          <h2>Espace Client</h2>
+          <p class="subtitle">Gérez votre carte de fidélité numérique Hikaya.</p>
+        </div>
+
+        <!-- Formulaire d'inscription (affiché si non connecté) -->
+        <div id="client-form-section">
+          <div class="card form-card">
+            <h3>✨ Créer mon compte fidélité</h3>
+            <p class="form-desc">Rejoignez la communauté Hikaya et commencez à cumuler des points dès maintenant.</p>
+
+            <div class="form-group">
+              <label for="client-prenom">Prénom *</label>
+              <input type="text" id="client-prenom" placeholder="Ex : Fatima" />
+            </div>
+            <div class="form-group">
+              <label for="client-nom">Nom *</label>
+              <input type="text" id="client-nom" placeholder="Ex : Benali" />
+            </div>
+            <div class="form-group">
+              <label for="client-email">Email *</label>
+              <input type="email" id="client-email" placeholder="Ex : fatima@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="client-etablissement">Établissement</label>
+              <select id="client-etablissement">
+                <option value="">Sélectionnez votre établissement</option>
+                <option value="USMBA - Faculté des Sciences">USMBA - Faculté des Sciences</option>
+                <option value="USMBA - Faculté des Lettres">USMBA - Faculté des Lettres</option>
+                <option value="USMBA - Faculté de Médecine">USMBA - Faculté de Médecine</option>
+                <option value="USMBA - ENCG">USMBA - ENCG</option>
+                <option value="USMBA - ENSA">USMBA - ENSA</option>
+                <option value="École privée">École privée</option>
+                <option value="Autre">Autre</option>
+              </select>
+            </div>
+
+            <button class="btn-primary" onclick="inscrireClient()">
+              <i class="fa fa-star"></i> Rejoindre Hikaya
+            </button>
+
+            <p class="form-login-link">Déjà inscrit ? <a href="#" onclick="afficherConnexionClient()">Accéder à mon compte</a></p>
+          </div>
+        </div>
+
+        <!-- Formulaire de connexion (email) -->
+        <div id="client-login-section" style="display:none;">
+          <div class="card form-card">
+            <h3>🔑 Accéder à mon compte</h3>
+            <div class="form-group">
+              <label for="login-email">Votre email</label>
+              <input type="email" id="login-email" placeholder="fatima@example.com" />
+            </div>
+            <button class="btn-primary" onclick="connexionClient()">Se connecter</button>
+            <p class="form-login-link"><a href="#" onclick="afficherFormInscription()">← Créer un nouveau compte</a></p>
+          </div>
+        </div>
+
+        <!-- Tableau de bord client (affiché après connexion) -->
+        <div id="client-dashboard" style="display:none;">
+
+          <div class="dashboard-header card">
+            <div class="dashboard-avatar" id="dash-avatar">H</div>
+            <div class="dashboard-info">
+              <h3 id="dash-nom">Nom du client</h3>
+              <p id="dash-id" class="dash-id-badge">HIK-0000</p>
+              <p id="dash-etab" class="dash-etab"></p>
+            </div>
+            <div class="dashboard-niveau">
+              <span id="dash-badge-niveau">🌱 Nouveau</span>
+            </div>
+          </div>
+
+          <div class="dashboard-stats">
+            <div class="stat-card">
+              <div class="stat-number" id="dash-points">0</div>
+              <div class="stat-label">Points cumulés</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" id="dash-restants">10</div>
+              <div class="stat-label">Points avant récompense</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" id="dash-cadeaux">0</div>
+              <div class="stat-label">Boissons offertes</div>
+            </div>
+          </div>
+
+          <!-- Barre de progression -->
+          <div class="progress-section card">
+            <p>Progression vers la prochaine boisson gratuite :</p>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" id="dash-progress"></div>
+            </div>
+            <p class="progress-label" id="dash-progress-label">0 / 10 points</p>
+          </div>
+
+          <!-- Pseudo QR code -->
+          <div class="qr-section card">
+            <h4>📱 Mon code Hikaya</h4>
+            <p>Présentez ce code au comptoir lors de chaque commande.</p>
+            <div class="qr-block" id="dash-qr">
+              <div class="qr-inner" id="dash-qr-id">HIK-0000</div>
+            </div>
+          </div>
+
+          <!-- Actions client -->
+          <div class="actions-section">
+            <button class="btn-primary" onclick="simulerAchat()">
+              ☕ Simuler un achat (+1 point)
+            </button>
+            <button class="btn-secondary" onclick="utiliserPoints()">
+              🎁 Utiliser 10 points (boisson offerte)
+            </button>
+            <button class="btn-ghost" onclick="deconnexionClient()">
+              <i class="fa fa-sign-out-alt"></i> Se déconnecter
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PAGE : ESPACE ADMIN ===== -->
+    <section id="page-admin" class="page">
+      <div class="page-inner">
+        <div class="page-header">
+          <p class="eyebrow">Gestion</p>
+          <h2>Espace Admin</h2>
+          <p class="subtitle">Réservé à l'équipe Hikaya.</p>
+        </div>
+
+        <!-- Formulaire de connexion admin -->
+        <div id="admin-login-section">
+          <div class="card form-card admin-login-card">
+            <div class="admin-lock-icon">🔒</div>
+            <h3>Connexion Administrateur</h3>
+            <p>Accès réservé au gérant de Hikaya.</p>
+            <div class="form-group">
+              <label for="admin-password">Mot de passe</label>
+              <input type="password" id="admin-password" placeholder="••••••••••" onkeypress="if(event.key==='Enter') connexionAdmin()" />
+            </div>
+            <button class="btn-primary" onclick="connexionAdmin()">
+              <i class="fa fa-lock"></i> Accéder au panneau
+            </button>
+            <p class="admin-hint">💡 Démo : le mot de passe est <code>adminhikaya</code></p>
+          </div>
+        </div>
+
+        <!-- Panneau admin (après connexion) -->
+        <div id="admin-panel" style="display:none;">
+
+          <!-- Barre de recherche -->
+          <div class="admin-toolbar card">
+            <h3>🗂 Gestion des clients</h3>
+            <div class="admin-search">
+              <input type="text" id="admin-search-input" placeholder="Rechercher par nom, email ou ID…" oninput="filtrerClients()" />
+              <span class="search-icon"><i class="fa fa-search"></i></span>
+            </div>
+            <div class="admin-actions-top">
+              <button class="btn-ghost small" onclick="deconnexionAdmin()">
+                <i class="fa fa-sign-out-alt"></i> Déconnexion
+              </button>
+            </div>
+          </div>
+
+          <!-- Stats rapides -->
+          <div class="admin-stats">
+            <div class="stat-card">
+              <div class="stat-number" id="admin-total-clients">0</div>
+              <div class="stat-label">Clients inscrits</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" id="admin-total-points">0</div>
+              <div class="stat-label">Points distribués</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" id="admin-total-vip">0</div>
+              <div class="stat-label">Clients VIP</div>
+            </div>
+          </div>
+
+          <!-- Liste des clients -->
+          <div class="card">
+            <table class="clients-table" id="clients-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Nom complet</th>
+                  <th>Email</th>
+                  <th>Établissement</th>
+                  <th>Points</th>
+                  <th>Niveau</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="clients-tbody">
+                <!-- Rempli dynamiquement par JS -->
+              </tbody>
+            </table>
+            <p id="no-clients-msg" style="display:none; text-align:center; padding:2rem; color:#999;">
+              Aucun client inscrit pour le moment.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-arabic">حكاية</span>
+        <span class="logo-tagline">Café · Étude · Fleurs</span>
+      </div>
+      <div class="footer-info">
+        <p>📍 Fès, Maroc — Campus USMBA</p>
+        <p>📸 @hikaya.fes</p>
+      </div>
+      <p class="footer-copy">© 2025 Hikaya — Projet étudiant · Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <!-- Zone de notifications toast -->
+  <div id="toast-container"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
